@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "External Path Item Reference Test",
+    "version": "1.0.0",
+    "description": "Test fixture for importing externally defined OpenAPI path items.",
+    "license": {
+      "name": "CC0-1.0",
+      "identifier": "CC0-1.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://httpbingo.org"
+    }
+  ],
+  "tags": [
+    {
+      "name": "System",
+      "description": "Service health."
+    },
+    {
+      "name": "Widgets",
+      "description": "Widget lookups."
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/widgets": {
+      "$ref": "./widget-list.json"
+    },
+    "/widgets/{widgetId}": {
+      "$ref": "./widget-detail.json"
+    },
+    "/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Check service health",
+        "tags": [
+          "System"
+        ],
+        "responses": {
+          "204": {
+            "description": "Service is healthy"
+          },
+          "401": {
+            "description": "Authentication is required"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

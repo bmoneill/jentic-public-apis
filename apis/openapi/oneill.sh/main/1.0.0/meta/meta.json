@@ -1,0 +1,72 @@
+{
+  "$schema": "https://jentic.com/schemas/api-meta.schema.json",
+  "id": "urn:oak:oneill.sh:main:1.0.0",
+  "status": "staging",
+  "bundled": true,
+  "info": {
+    "vendor": "oneill.sh",
+    "apiName": "main",
+    "version": "1.0.0",
+    "oasVersion": "3.1.0",
+    "license": "CC0-1.0"
+  },
+  "artifacts": {
+    "base": "https://github.com/bmoneill/jentic-public-apis/tree/main/apis/openapi/oneill.sh/main/1.0.0",
+    "entry": "https://raw.githubusercontent.com/bmoneill/jentic-public-apis/refs/heads/main/apis/openapi/oneill.sh/main/1.0.0/openapi.json"
+  },
+  "meta": {
+    "timestamps": {
+      "added": "2026-12-03T13:48:43+00:00",
+      "updated": "2026-12-03T13:48:43+00:00"
+    },
+    "diagnostics": {
+      "severity": {
+        "errors": 9,
+        "warnings": 3,
+        "info": 26
+      },
+      "source": {
+        "repair": 0,
+        "validator": 32,
+        "loader": 4,
+        "parser": 0,
+        "comparator": 0,
+        "converter": 0,
+        "fs": 0
+      }
+    },
+    "references": {
+      "relative": 0,
+      "absolute": 0
+    },
+    "import": {
+      "source": {
+        "url": "https://gist.githubusercontent.com/bmoneill/0785e108ca61010e0ad204add8a8d8ba/raw/4402c4881196083e063763e218693ee770152dd1/openapi.json",
+        "apiId": "",
+        "apiVersionId": "",
+        "resolvedOriginalUrl": "https://gist.githubusercontent.com/bmoneill/0785e108ca61010e0ad204add8a8d8ba/raw/4402c4881196083e063763e218693ee770152dd1/openapi.json",
+        "retrievedAt": "2026-12-03T13:48:43"
+      },
+      "diagnostics": {
+        "severity": {
+          "errors": 9,
+          "warnings": 3,
+          "info": 22
+        },
+        "source": {
+          "repair": 0,
+          "validator": 32,
+          "loader": 0,
+          "parser": 0,
+          "comparator": 0,
+          "converter": 0,
+          "fs": 0
+        },
+        "persistentInvalidRefs": false,
+        "rewrittenInvalidRefs": false
+      },
+      "bundleSameAsRoot": true,
+      "bundleSameAsImported": false
+    }
+  }
+}
