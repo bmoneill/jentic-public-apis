@@ -313,6 +313,9 @@ jobs:
           LLM_LIGHT_MODEL: ${{ vars.LLM_LIGHT_MODEL }}
           AWS_REGION: ${{ vars.AWS_REGION }}
           AWS_BEARER_TOKEN_BEDROCK: ${{ secrets.AWS_BEARER_TOKEN_BEDROCK }}
+          # For Anthropic, set both provider variables to ANTHROPIC and
+          # LLM_LIGHT_MODEL to an Anthropic model ID in repository variables.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           echo "Importing URL: $IMPORT_URL"
           echo "Using Apitools Label: $LABEL"
