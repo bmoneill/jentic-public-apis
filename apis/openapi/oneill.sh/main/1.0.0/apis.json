@@ -1,0 +1,49 @@
+{
+  "aid": "oneill.sh:main-1.0.0",
+  "name": "External Path Item Reference Test",
+  "type": "Index",
+  "description": "Test fixture for importing externally defined OpenAPI path items.",
+  "url": "https://raw.githubusercontent.com/bmoneill/jentic-public-apis/refs/heads/main/apis/openapi/oneill.sh/main/1.0.0/apis.json",
+  "tags": [
+    "oneill.sh",
+    "main"
+  ],
+  "created": "2026-12-03",
+  "modified": "2026-12-03",
+  "specificationVersion": "0.19",
+  "access": "3rd-Party",
+  "maintainers": [
+    {
+      "FN": "Jentic",
+      "X-github": "jentic",
+      "url": "https://github.com/jentic"
+    }
+  ],
+  "apis": [
+    {
+      "aid": "oneill.sh:main-1.0.0",
+      "name": "External Path Item Reference Test",
+      "description": "Test fixture for importing externally defined OpenAPI path items.",
+      "image": "",
+      "baseURL": "https://httpbingo.org",
+      "humanURL": "https://github.com/bmoneill/jentic-public-apis/tree/main/apis/openapi/oneill.sh/main/1.0.0",
+      "version": "1.0.0",
+      "tags": [
+        "oneill.sh",
+        "main"
+      ],
+      "properties": [
+        {
+          "type": "OpenAPI",
+          "name": "OpenAPI definition",
+          "url": "https://raw.githubusercontent.com/bmoneill/jentic-public-apis/refs/heads/main/apis/openapi/oneill.sh/main/1.0.0/openapi.json",
+          "mediaType": "application/openapi+json"
+        },
+        {
+          "type": "GitHubRepo",
+          "url": "https://github.com/bmoneill/jentic-public-apis/tree/main/apis/openapi/oneill.sh/main/1.0.0"
+        }
+      ]
+    }
+  ]
+}

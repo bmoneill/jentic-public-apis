@@ -1,0 +1,66 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "External Path Item Reference Test",
+    "version": "1.0.0",
+    "description": "Test fixture for importing externally defined OpenAPI path items.",
+    "license": {
+      "name": "CC0-1.0",
+      "identifier": "CC0-1.0"
+    },
+    "x-jentic-source-url": "https://gist.githubusercontent.com/bmoneill/0785e108ca61010e0ad204add8a8d8ba/raw/4402c4881196083e063763e218693ee770152dd1/openapi.json"
+  },
+  "servers": [
+    {
+      "url": "https://httpbingo.org"
+    }
+  ],
+  "paths": {
+    "/widgets": {
+      "$ref": "./widget-list.json"
+    },
+    "/widgets/{widgetId}": {
+      "$ref": "./widget-detail.json"
+    },
+    "/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Check service health",
+        "tags": [
+          "System"
+        ],
+        "responses": {
+          "204": {
+            "description": "Service is healthy"
+          },
+          "401": {
+            "description": "Authentication is required"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "System",
+      "description": "Service health."
+    },
+    {
+      "name": "Widgets",
+      "description": "Widget lookups."
+    }
+  ]
+}

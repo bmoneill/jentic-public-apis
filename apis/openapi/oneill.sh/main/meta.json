@@ -1,0 +1,10 @@
+{
+  "oak_meta": "1.0.0",
+  "api_info": {
+    "id": "12dfba4cb1b92916c8cbfda6336f7631",
+    "format": "openapi",
+    "vendor": "oneill.sh",
+    "api_name": "main",
+    "friendly_id": "oneill.sh"
+  }
+}
